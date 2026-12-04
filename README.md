@@ -2,13 +2,52 @@
 
 **From parts and wholes to independently observable, governed systems**
 
+Direction authority: **m.A.R.S. (Michael Stuart)** · Private research repository · Initial documentation population complete
+
 Research context: [m.A.R.S. — Machine Mechanical Automatic Reconfiguration and Recovery System](https://github.com/mars-arx/mars-arx)
 
 > A system is not trustworthy merely because its components describe themselves as trustworthy. Its composition, observations, evidence, and authority must be distinguishable.
 
-This document introduces holonic design, examines its theoretical foundations, and connects those foundations to our research in Holoquary computation and composition, decomposition, observation, containment, independent trust, and recovery.
+Holonic design begins with a simple relationship: a constituent can be a whole in its own right and part of a larger whole. Our research extends that relationship into computation, universal description, observation, governed interaction and continuity under loss of trust.
 
-**Status:** Unpublished research draft. The historical theory, our documented research, and the illustrative architectural synthesis are distinguished throughout. The Holoquary and Lattice source material is internal research; review its inclusion before publication. Revision: 2026-12-04, following recovery and checksum verification of the October 2 Holoquary v1.3 archive.
+This repository brings those research lines together. It is a foundation for studying their relationships, not a single executable system. Established holonic theory is distinguished from human-origin project direction, machine-assisted prototypes, historical test reports and explanatory synthesis.
+
+**Status:** Private research draft; 23 Markdown documents including this overview. Four initial documentation tranches are complete. Internal Holoquary and Lattice material remains subject to publication review. No license has been selected for this repository, no production release is authorized, and no complete physical system is certified. Revision: 2026-12-04, following initial repository population.
+
+## Research at a glance
+
+```text
+                       HOLONIC DESIGN
+                             |
+       +---------------------+---------------------+
+       |                     |                     |
+  DESCRIPTION            COMPOSITION          OBSERVATION
+  Lattice                Holoquary            Manifestation
+  Decomposition          SHSS                 Evidence
+       |                     |                     |
+       +---------------------+---------------------+
+                             |
+                   GOVERNED INTERACTION
+                   Barrier Wall / Barrier-Maze
+                             |
+                   INDEPENDENT TRUST
+                   Authority containment
+                             |
+                   GOVERNED CONTINUITY
+                   Reconfiguration / recovery
+```
+
+The diagram is a reading map, not an execution order, physical topology or verified dependency graph.
+
+| Research question | Start here |
+|---|---|
+| What is a holon and how does it relate to a whole? | [Fundamentals below](#part-i--fundamentals) · [Terminology](fundamentals/terminology.md) |
+| How can computational constituents compose and reuse work? | [Holoquary](research/holoquary/README.md) |
+| How can compositions be synchronized, sorted and reconstituted? | [SHSS](research/shss/README.md) |
+| How can different kinds of entities share a representation? | [Lattice](research/lattice/README.md) · [Decomposition](research/decomposition/README.md) |
+| What can be established about an entity? | [Observation](theory/observation/README.md) · [Identity](theory/identity/README.md) · [Relationships](theory/relationships/README.md) |
+| What interactions are permitted, and who establishes trust? | [Barrier Wall](architecture/barrier-wall/README.md) · [Barrier-Maze](architecture/barrier-maze/README.md) · [Independent trust](architecture/independent-trust/README.md) · [Authority](theory/authority/README.md) |
+| What may survive the loss of confidence in an instance? | [Continuity](theory/continuity/README.md) · [Reconfiguration](architecture/reconfiguration/README.md) · [Recovery](architecture/recovery/README.md) |
 
 ## Contents
 
@@ -16,6 +55,7 @@ This document introduces holonic design, examines its theoretical foundations, a
 - [Part II — Theory and engineering](#part-ii--theory-and-engineering)
 - [Part III — Our work](#part-iii--our-work)
 - [Part IV — Research and qualification](#part-iv--research-and-qualification)
+- [Repository guide](#repository-guide)
 - [References](#references)
 
 ---
@@ -165,6 +205,8 @@ We distinguish the unit from its description, its statements from independent ev
 
 ### 10. Holoquary: from holonic description to computation
 
+[Computational composition](research/holoquary/README.md) · [Logic and knowledge](research/holoquary/logic-and-knowledge.md) · [Qualification](research/holoquary/qualification.md)
+
 Holoquary is an earlier m.A.R.S. research line, with surviving source artifacts dated October 2, 2026. It investigates the composition of computational holons, including deterministic logical and numerical kernels, typed interfaces, bounded evaluation, supervisory proposals and observation. The later November 22 SHSS research also uses Holoquary for logical compositions of holons and their references.[9][10]
 
 A holon can be described individually; a Holoquary concerns how holons are brought into a composition that can be evaluated, coordinated or reconstituted. This is a working explanatory distinction, not a locked universal type definition. The historical decision register explicitly leaves a complete cross-project definition open.
@@ -250,6 +292,8 @@ The architectural connection to the subsequent m.A.R.S. work is that internal ev
 
 ### 12. SHSS: composition, synchronization and reconstitution
 
+[SHSS research](research/shss/README.md) · [Candidate proof obligations](research/shss/proof-obligations.md)
+
 The November 22 SHSS research notes record a human-specified architecture in which an array object may be an element, holon or Holoquary. Holons negotiate exchanges and composition changes, and larger arrays may produce Holoquaries that reference holons. Ordering and compositional sorting are both contemplated. Rejection is bidirectional; failing holons may be rejected and their cargo reconstituted from memory. Each holon retains a pre-creation fallback, with restart from the original backup as a final recovery path.[10]
 
 The human-specified hive rule is particularly important: **in hive mode, actions can occur only on synchronization.** The synchronization domain, admission mechanism and meaning of the other named modes remain unresolved. No semantics are invented for the source's `autonomous` and `autistic` modes.
@@ -275,6 +319,8 @@ The SHSS priorities are correctness, resource efficiency and robustness under pr
 
 ### 13. Lattice: universal holonic representation
 
+[Lattice research](research/lattice/README.md) · [Decomposition](research/decomposition/README.md)
+
 The Lattice decomposition research begins with everyday distinctions: what a person says about themselves, what they display, what remains hidden, and what another person can establish through observation. It then generalizes those questions beyond people to objects, processes, and software threads.[5]
 
 The objective is a generic representation that does not require each domain to invent a separate model of identity, composition, use, and observation.
@@ -291,6 +337,8 @@ Four recurring lenses appear in the research:
 These lenses are neither mandatory psychological faculties nor sequential execution stages. For a mechanical object, an attributed machine-state assertion may be appropriate where a personal belief is not.
 
 ### 14. Observation before interpretation
+
+[Observation and concealment](theory/observation/README.md) · [Relations and interrogatives](theory/relationships/README.md)
 
 The research distinguishes a manifestation from its reception and interpretation.
 
@@ -321,6 +369,8 @@ The arrows show separate evidence paths, not an implemented protocol. Independen
 Privacy and secrecy are not equivalent to deception. An observer's lack of access cannot be converted into evidence of misconduct. Conversely, a persuasive self-description does not establish authenticity.
 
 ### 15. Self, structure, and context
+
+[Identity and lineage](theory/identity/README.md) · [Universal construct](research/lattice/construct.md) · [References and safeguards](research/lattice/references-and-safeguards.md)
 
 The Lattice research separates the underlying entity from the different roles and descriptions it may acquire. A person can act as a customer in one context and a supervisor in another. Changing roles need not create a new person. A process can change its assigned work without necessarily changing its underlying execution identity.
 
@@ -360,6 +410,8 @@ The block names above preserve the source terminology rather than silently renam
 
 ### 16. Knowing one's value without self-authorizing
 
+[Authority](theory/authority/README.md)
+
 A service can be necessary to a mission under specific conditions. Its necessity can affect prioritization, dependency assessment, and recovery planning. It does not justify granting that service unlimited authority over its own existence.
 
 For example, a compromised observation service may have to be isolated and replaced precisely because observation is critical to the mission.
@@ -367,6 +419,8 @@ For example, a compromised observation service may have to be isolated and repla
 The distinction is between preserving a responsibility or function and preserving a particular implementation or running instance. Self-assessed criticality is an assertion to evaluate, not a grant of authority.[5]
 
 ### 17. Barrier Wall: governing the boundary
+
+[Boundary architecture](architecture/barrier-wall/README.md) · [Independent trust and observation](architecture/independent-trust/README.md)
 
 [Barrier Wall](https://github.com/mars-arx/Barrier-Wall) rejects the model of a trusted interior enclosed by a single defensive perimeter. Its documented design uses layered, asymmetric, overlapping, directional and read-only boundaries, with separately evaluated evidence and restricted state transitions.[6]
 
@@ -402,6 +456,8 @@ The architecture also separates signature validity, current identity, message ad
 
 ### 18. Barrier-Maze: arrangements of boundaries
 
+[Governed traversal](architecture/barrier-maze/README.md)
+
 [Barrier-Maze](https://github.com/mars-arx/Barrier-Maze) is defined as a configuration of Barrier Walls with either an accepted or no accepted means of traversal.[8]
 
 A maze is not merely a collection of obstacles. In this research context, the accepted relationship between a source, a boundary, and a destination matters as much as the existence of a route.
@@ -417,6 +473,8 @@ A maze is not merely a collection of obstacles. In this research context, the ac
 This is an illustration of the published definition, not a maze routing algorithm or a claim of implemented dynamic path selection.
 
 ### 19. Recovery as continuity rather than blanket reinstatement
+
+[Continuity](theory/continuity/README.md) · [Reconfiguration](architecture/reconfiguration/README.md) · [Recovery](architecture/recovery/README.md)
 
 The m.A.R.S. introduction describes preserving original evidence, recording transformations, and independently validating reconstructed information before it receives operational authority.[4] Barrier Wall further specifies post-recovery hold and persistence of undischarged vetoes.[7]
 
@@ -490,7 +548,7 @@ Before an integrated holonic assurance system can be claimed, the research must 
 
 The Lattice vocabulary also includes short source-defined names (`ego`, `core`, `self`, `use`). The Barrier Wall charter requires native names of at least five characters. This draft preserves the original schema labels and records the discrepancy for explicit resolution rather than imposing a migration.[5][6]
 
-No source establishes that Holoquary, Lattice and Barrier Wall share an implemented integrated runtime or that the complete architecture has been implemented. The cross-project placement and diagrams in this document are explanatory synthesis, not new canonical interfaces. No executable source was run and no repository was modified during this revision.
+No source establishes that Holoquary, Lattice and Barrier Wall share an implemented integrated runtime or that the complete architecture has been implemented. The cross-project placement and diagrams in this document are explanatory synthesis, not new canonical interfaces. No executable source was run during the initial documentation population or this README revision. The repository contains research documentation, not an integrated executable. The original internal archives and JSON specimen remain separately preserved.
 
 #### Holoquary archive recovery and evidence ceiling
 
@@ -501,6 +559,25 @@ c0a111eef7fa49c12eba954665083541660515fee585e61c580e368c0c998414
 ```
 
 This establishes the retrieved package's internal integrity, not independently authenticated authorship, historical byte identity against an external trusted digest, or correctness of its programs. The October 2 test report records 857,664 assertions for the new nonrecursive module, successful GCC and Clang functional suites, and targeted sanitizer coverage in a Linux x86-64 hosted environment. Its combined baseline invocation timed out during neural test compilation; standalone checks were subsequently reported separately. The full inherited sanitizer target was not run in that pass. No tests were rerun for this README revision. The November 8 reconstruction has its own separately reported 187,861 assertions and must not inherit the October count.[9][11]
+
+## Repository guide
+
+The initial population is organized by subject rather than by runtime dependencies. Every document below is a research exposition or register; none establishes a new canonical implementation contract by its presence in Git.
+
+| Area | Documents |
+|---|---|
+| Fundamentals | [Terminology register](fundamentals/terminology.md) |
+| Theory | [Observation](theory/observation/README.md) · [Identity](theory/identity/README.md) · [Relationships](theory/relationships/README.md) · [Authority](theory/authority/README.md) · [Continuity](theory/continuity/README.md) |
+| Holoquary | [Overview and development lineage](research/holoquary/README.md) · [Logic, data and knowledge](research/holoquary/logic-and-knowledge.md) · [Historical qualification](research/holoquary/qualification.md) |
+| SHSS | [Composition and sorting](research/shss/README.md) · [Proof obligations and counterexamples](research/shss/proof-obligations.md) |
+| Lattice | [Universal representation](research/lattice/README.md) · [Block-encoded construct](research/lattice/construct.md) · [References and safeguards](research/lattice/references-and-safeguards.md) |
+| Decomposition | [Research relationship map](research/decomposition/README.md) |
+| Architecture | [Barrier Wall](architecture/barrier-wall/README.md) · [Barrier-Maze](architecture/barrier-maze/README.md) · [Independent trust](architecture/independent-trust/README.md) · [Reconfiguration](architecture/reconfiguration/README.md) · [Recovery](architecture/recovery/README.md) |
+| Governance and evidence | [Research governance](governance/README.md) · [Source provenance register](references/provenance.md) |
+
+### Research continuation
+
+The next research phase is formalization, not a claim of completed architecture. The unresolved work is to establish minimum descriptive requirements, composition and observer-relative semantics, typed relationships, identity continuity, reference binding, bounded authority and independently validated recovery. These are research questions rather than adopted designs. See the source-specific open questions in the linked documents.
 
 ## References
 
