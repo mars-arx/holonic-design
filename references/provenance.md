@@ -1,27 +1,17 @@
 # Source provenance register
 
-Date: 2026-12-04. Private research draft.
+Date: 2026-12-04. Public-facing source summary.
 
-## Initial README
-
-The initial substantive README is the revised local holonic-design README. Its SHA-256 is:
-
-`9e46fdfd6fdfbad6d288c678e3cc2179ff2bf1495c1befce8fb1ca80700ee54e`
-
-Git blob: `4b3cb93cdd0d5274f51dfbc66445402cefedd511`. Remote content and blob matched the local source on initial population.
-
-## Internal research
+## Research sources
 
 | Source | Standing |
 |---|---|
-| Holoquary October 2, 2026 v1.3 original source ZIP | Retrieved from Library; 158 files including manifest; 157/157 manifest entries reported verified. Archive SHA-256 below. Historical hosted tests not rerun. |
+| Holoquary October 2, 2026 v1.3 original source ZIP | Internal manifest entries reported verified (157/157). Historical hosted tests not rerun. |
 | Holoquary November 8, 2026 v1.3 reconstruction | Separate reconstruction, not asserted byte-identical to October source. |
 | SHSS Research Notes — Investigation 004, 2026-11-22 | Human-specified architecture and research proposals; no implementation or proof claim. |
 | Lattice — Comprehensive Conversation Redux, 2026-12-04 | Research consolidation; not verbatim transcript or locked schema. Structural JSON specimen only. |
 
-October ZIP SHA-256: `c0a111eef7fa49c12eba954665083541660515fee585e61c580e368c0c998414`.
-
-Internal checksums establish package consistency, not independent authentication. Original internal source archives are not included in this tranche.
+Internal checksums establish package consistency, not independent authentication. Original source archives are not distributed in this repository.
 
 ## Related GitHub source snapshots
 
