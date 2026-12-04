@@ -4,7 +4,7 @@
 
 The December 4, 2026 Lattice redux identifies its project as Decomposition / Universal Holonic Construct. This research addresses the description of constituents and relationships before deciding how they may compose, communicate, be observed or recover.
 
-The [Decomposition repository](https://github.com/mars-arx/decomposition) is a separate project. This document does not claim an implemented dependency on it or duplicate its contents.
+The Decomposition research is a separate project. This document does not claim an implemented dependency on it or duplicate its contents.
 
 ## Distinguish descriptive and computational decomposition
 
