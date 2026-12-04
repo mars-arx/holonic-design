@@ -1,8 +1,8 @@
 # Lattice — universal holonic representation
 
-**Status:** Private research synthesis, not a canonical schema or runtime.
+**Status:** Research synthesis, not a canonical schema or runtime.
 **Direction authority:** m.A.R.S. (Michael Stuart).
-**Source:** Lattice_Complete_Conversation_Redux_2026-12-04.md, sections 1–13 and Appendix A. The redux is a consolidation, not a certified verbatim transcript.
+**Source:** Lattice — Comprehensive Conversation Redux, December 4, 2026, sections 1–13 and Appendix A. The redux is a consolidation, not a certified verbatim transcript.
 
 ## Research trajectory
 
@@ -46,7 +46,7 @@ The recurring research lenses are Being, Belief, Understanding and Observation. 
 
 ## Evidence boundary
 
-The surviving source records 64 chronological research checkpoints, a reported missing-response issue, and a prior Markdown/JSONL synchronization discrepancy. This repository does not claim to recover absent messages or to certify a full transcript.
+The source is a research consolidation, not a certified complete conversation transcript.
 
 The empty construct specimen is historically reported as structurally checked. No verified runtime resolver, lock manager, backup service or recovery engine is established. The original research artifact and its embedded JSON are not republished here.
 
