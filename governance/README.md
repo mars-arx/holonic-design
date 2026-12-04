@@ -1,6 +1,6 @@
 # Research governance
 
-Status: PRIVATE RESEARCH DRAFT — not an adopted constitution or production specification.
+Status: PUBLIC-FACING RESEARCH DOCUMENTATION — not an adopted constitution or production specification.
 
 Direction authority: m.A.R.S. (Michael Stuart).
 
@@ -14,7 +14,7 @@ This repository consolidates holonic design theory and research. It is not an in
 - Do not infer authority from identity, capability, membership, observation, self-assessed worth or recovery.
 - Retain unknowns explicitly; do not silently fill gaps or reconcile conflicting terminology.
 - Preserve existing source identifiers; proposed new native labels follow the five-character minimum and human-readable naming convention. The short Lattice labels remain an explicit unresolved compatibility question.
-- Keep private research and production material withheld from public release. Remote write authorization is not public publication authorization.
+- Public documentation does not authorize disclosure of separately held source artifacts, confidential research or production material. Further disclosure requires explicit authorization.
 - License selection remains pending. Do not infer a license for this repository from licenses on related projects.
 
 ## Research progression
