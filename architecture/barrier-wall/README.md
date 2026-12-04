@@ -1,6 +1,6 @@
 # Barrier Wall — boundaries between holons
 
-**Status:** Source-derived architectural exposition, private research draft.
+**Status:** Source-derived architectural exposition, research exposition.
 **Direction authority:** m.A.R.S. (Michael Stuart).
 **Source:** [Barrier Wall public README](https://github.com/mars-arx/Barrier-Wall/blob/main/README.md), [Master Design Charter](https://github.com/mars-arx/Barrier-Wall/blob/main/docs/00_MASTER_DESIGN_CHARTER.md), and [Independent Design Spine](https://github.com/mars-arx/Barrier-Wall/blob/main/docs/02_INDEPENDENT_DESIGN_SPINE.md). Source blobs matched the previously recorded provenance on 2026-12-04.
 
