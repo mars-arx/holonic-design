@@ -1,6 +1,6 @@
 # Holoquary — computational composition
 
-**Status:** Historical research synthesis, private draft; not an adopted cross-project specification.
+**Status:** Historical research synthesis; not an adopted cross-project specification.
 **Direction authority:** m.A.R.S. (Michael Stuart). Historical C99 implementation and technical synthesis: machine-assisted.
 
 Holoquary investigates composition of bounded computational constituents, preservation of mathematical semantics across interfaces, inspectability, and controlled reuse of work. The complete formal cross-project definition remains open.
