@@ -2,7 +2,7 @@
 
 **From parts and wholes to independently observable, governed systems**
 
-Direction authority: **m.A.R.S. (Michael Stuart)** · Private research repository · Initial documentation population complete
+Direction authority: **m.A.R.S. (Michael Stuart)** · Public research repository · Initial documentation population complete
 
 Research context: [m.A.R.S. — Machine Mechanical Automatic Reconfiguration and Recovery System](https://github.com/mars-arx/mars-arx)
 
@@ -12,7 +12,7 @@ Holonic design begins with a simple relationship: a constituent can be a whole i
 
 This repository brings those research lines together. It is a foundation for studying their relationships, not a single executable system. Established holonic theory is distinguished from human-origin project direction, machine-assisted prototypes, historical test reports and explanatory synthesis.
 
-**Status:** Private research draft; 23 Markdown documents including this overview. Four initial documentation tranches are complete. Internal Holoquary and Lattice material remains subject to publication review. No license has been selected for this repository, no production release is authorized, and no complete physical system is certified. Revision: 2026-12-04, following initial repository population.
+**Status:** Public-facing research documentation; 23 Markdown documents including this overview. No production release is authorized, no complete physical system is certified, and no license has been selected. Original research artifacts remain separately preserved.
 
 ## Research at a glance
 
@@ -552,13 +552,7 @@ No source establishes that Holoquary, Lattice and Barrier Wall share an implemen
 
 #### Holoquary archive recovery and evidence ceiling
 
-The Library copy of `holoquary_nonrecursive_v1_3_source.zip` is dated October 2, 2026. It was reopened directly, rather than substituting the November 8 reconstructed v1.3 candidate. The archive contains 158 regular file entries: 157 manifest-covered files and the manifest itself. All 157 SHA-256 entries match their archived bytes; ZIP CRC verification found no bad member. The SHA-256 of the complete retrieved ZIP is:
-
-```text
-c0a111eef7fa49c12eba954665083541660515fee585e61c580e368c0c998414
-```
-
-This establishes the retrieved package's internal integrity, not independently authenticated authorship, historical byte identity against an external trusted digest, or correctness of its programs. The October 2 test report records 857,664 assertions for the new nonrecursive module, successful GCC and Clang functional suites, and targeted sanitizer coverage in a Linux x86-64 hosted environment. Its combined baseline invocation timed out during neural test compilation; standalone checks were subsequently reported separately. The full inherited sanitizer target was not run in that pass. No tests were rerun for this README revision. The November 8 reconstruction has its own separately reported 187,861 assertions and must not inherit the October count.[9][11]
+The October 2, 2026 Holoquary v1.3 archive was recovered and checked against its internal manifest (157 matching entries). This establishes the retrieved package's internal integrity, not independently authenticated authorship, historical byte identity against an external trusted digest, or correctness of its programs. The October 2 test report records 857,664 assertions for the new nonrecursive module, successful GCC and Clang functional suites, and targeted sanitizer coverage in a Linux x86-64 hosted environment. Its combined baseline invocation timed out during neural test compilation; standalone checks were subsequently reported separately. The full inherited sanitizer target was not run in that pass. No tests were rerun for this README revision. The November 8 reconstruction has its own separately reported 187,861 assertions and must not inherit the October count.[9][11]
 
 ## Repository guide
 
@@ -590,13 +584,13 @@ The next research phase is formalization, not a claim of completed architecture.
 ### Our research sources
 
 4. [m.A.R.S. framework introduction](https://github.com/mars-arx/mars-arx/blob/main/README.md) and [project website](https://mars-arx.github.io/).
-5. *Lattice — Comprehensive Conversation Redux*, 2026-12-04, supplied research document `Lattice_Complete_Conversation_Redux_2026-12-04.md`, sections 1, 4, 7–13 and Appendix B. Internal research source; no public link asserted.
+5. *Lattice — Comprehensive Conversation Redux*, December 4, 2026. Research consolidation; source artifact not distributed here.
 6. [Barrier Wall — Public Technical Disclosure & Reference Architecture](https://github.com/mars-arx/Barrier-Wall/blob/main/README.md) and [Master Design Charter](https://github.com/mars-arx/Barrier-Wall/blob/main/docs/00_MASTER_DESIGN_CHARTER.md).
 7. [Barrier Wall Independent Design Spine](https://github.com/mars-arx/Barrier-Wall/blob/main/docs/02_INDEPENDENT_DESIGN_SPINE.md).
 8. [Barrier-Maze definition](https://github.com/mars-arx/Barrier-Maze/blob/main/README.md).
-9. *Holoquary v1.3 — Normalized nonrecursive higher functions and state (candidate)*, October 2, 2026. Reopened internal archive `holoquary_nonrecursive_v1_3_source.zip`: `README.md`, `MANIFEST_SHA256.txt`, `docs/V13_FUNCTION_CONTRACT.md`, `docs/V13_TEST_REPORT.md`, and `reference/holoquary_controller_docs_v0_3/README.md` and `DECISIONS.md`. Contains predecessor descriptions and preserved source kernels. Direction authority: m.A.R.S.; assistant-generated candidate implementation. No public link asserted.
-10. *SHSS Research Notes — Investigation 004*, November 22, 2026, `SHSS_Research_Notes_004.md`. Human-origin research with machine assistance; human-specified architecture, investigations N-015 through N-027, provisional state machine, proof obligations and counterexamples. Internal source.
-11. *Holoquary v1.3 — RECONSTITUTED nonrecursive baseline*, November 8, 2026, `README(20261108-164110).md`. Separate reconstruction record; the prior source was unavailable in its active runtime. Internal source; not a substitute for the recovered October archive.
+9. *Holoquary v1.3 — Normalized nonrecursive higher functions and state (candidate)*, October 2, 2026. Historical research and test report; original source archive not distributed here. Direction authority: m.A.R.S.; machine-assisted candidate implementation.
+10. *SHSS Research Notes — Investigation 004*, November 22, 2026. Human-origin research with machine assistance; source artifact not distributed here.
+11. *Holoquary v1.3 — Reconstituted nonrecursive baseline*, November 8, 2026. Separate historical reconstruction record; not a substitute for the recovered October archive.
 
 ---
 
