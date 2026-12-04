@@ -28,7 +28,7 @@ Do not substitute this result for the October result or describe either as indep
 
 ## Archive custody
 
-The original October ZIP was subsequently retrieved from the Library and its internal manifest was reported checked in the preceding recovery tranche: 157 matching entries, 158 files including the manifest. See the [provenance register](../../references/provenance.md).
+The original October archive was subsequently recovered and its internal manifest was reported checked: 157 matching entries, 158 files including the manifest. See the [provenance register](../../references/provenance.md).
 
 ## Open qualification boundaries
 
